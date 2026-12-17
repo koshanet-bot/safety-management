@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>일일 안전뉴스 브리핑 제7호</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#17365d;--navy2:#24507f;--ink:#111;--sub:#444;--line:#c7d8e4;--bg:#dfeaf2;--yellow:#ffd43b;--orange:#f08c2e;--red:#c0392b;--blue:#1a5fa8;--green:#2f8f4e;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);font-family:'Noto Sans KR',-apple-system,sans-serif;color:var(--ink);line-height:1.6;padding:16px 12px 40px;}
+.wrap{max-width:900px;margin:0 auto;}
+header.top{background:linear-gradient(100deg,var(--navy) 0%,var(--navy2) 70%,#3a6fa5 100%);border-radius:10px;padding:20px 22px;margin-bottom:16px;}
+header.top .badge{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:900;letter-spacing:.5px;padding:3px 10px;border-radius:4px;margin-bottom:8px;}
+header.top h1{color:#fff;font-size:26px;font-weight:900;letter-spacing:-1px;line-height:1.2;}
+header.top .date{color:#dce9f5;font-size:13px;font-weight:500;margin-top:6px;}
+header.top .by{color:#c8dcef;font-size:11.5px;margin-top:10px;}
+.lead{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:8px;padding:14px 16px;margin-bottom:18px;font-size:14px;}
+.lead b{color:var(--navy);}
+section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin-bottom:14px;}
+h2.sec{font-size:17px;font-weight:900;color:var(--navy);border-bottom:3px solid var(--yellow);padding-bottom:7px;margin-bottom:12px;letter-spacing:-.5px;}
+h3.art{font-size:15.5px;font-weight:900;margin:14px 0 6px;letter-spacing:-.3px;line-height:1.35;}
+h3.art:first-of-type{margin-top:0;}
+ul{list-style:none;margin:6px 0;}
+li{font-size:13.5px;padding-left:14px;position:relative;margin-bottom:5px;}
+li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--navy2);}
+p{font-size:13.5px;margin:6px 0;}
+.src{font-size:12px;color:var(--sub);margin-top:6px;padding-top:5px;border-top:1px dotted var(--line);}
+.src a{color:var(--blue);text-decoration:none;word-break:break-all;}
+.act{background:#eaf6ee;border-left:5px solid var(--green);border-radius:4px;padding:8px 12px;margin:8px 0 4px;font-size:13px;}
+.act b{color:#1e6b38;}
+.chk{background:#fdf0e0;border-left:5px solid var(--orange);border-radius:4px;padding:8px 12px;margin:8px 0 4px;font-size:13px;}
+.chk b{color:#a55a00;}
+.warn{background:#fbeaea;border-left:5px solid var(--red);border-radius:4px;padding:10px 12px;margin:8px 0;font-size:12.8px;}
+.warn b{color:#9b2c21;}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:12.5px;}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;}
+th{background:var(--navy);color:#fff;font-weight:700;white-space:nowrap;}
+tr:nth-child(even) td{background:#f5f9fc;}
+td.d{white-space:nowrap;font-weight:700;}
+.tag{display:inline-block;font-size:11px;font-weight:900;padding:2px 7px;border-radius:3px;margin-right:6px;vertical-align:1px;}
+.t-r{background:#fbeaea;color:#9b2c21;}.t-b{background:#e7f0fa;color:#124a85;}.t-g{background:#eaf6ee;color:#1e6b38;}.t-o{background:#fdf0e0;color:#a55a00;}
+.note{font-size:12.3px;color:var(--sub);margin-top:8px;}
+ol.todo{counter-reset:n;list-style:none;}
+ol.todo li{counter-increment:n;padding-left:28px;margin-bottom:8px;font-size:13.5px;}
+ol.todo li::before{content:counter(n);position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;font-size:11.5px;font-weight:900;text-align:center;line-height:20px;}
+footer{text-align:center;font-size:12px;color:var(--sub);padding:16px 8px;line-height:1.7;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <span class="badge">DAILY BRIEFING</span>
+  <h1>일일 안전뉴스 브리핑 제7호</h1>
+  <div class="date">2026년 12월 17일 목요일 · 제조업·건설업 공통</div>
+  <div class="by">발행 한국재해예방관리원(주) · 안전자료실 safetyplum.github.io</div>
+</header>
+
+<div class="lead">
+  <b>오늘의 핵심</b> — 노동부가 반도체 제조사업장 27곳 점검에서 산업안전보건법 위반 <b>338건</b>을 적발하고, 유사사고가 반복되는 사업장의 감독을 강화하겠다고 밝혔습니다. 같은 날 오후 여수 플라스틱 제조업체에서 추락 부상 사고가 있었습니다. 오늘 웹에서 확인된 중대재해 사이렌 신규 배포분과 신규 선고 판결은 없습니다. 위험성평가 과태료 1단계 시행까지 <b>D-15</b>입니다.
+</div>
+
+<section>
+  <h2 class="sec">① 머리기사</h2>
+
+  <h3 class="art"><span class="tag t-r">1</span>노동부, 반도체 제조사업장 27곳에서 산안법 위반 338건 적발 — 반복 사고 사업장 감독 강화</h3>
+  <ul>
+    <li>고용노동부는 2026.12.17 안전보건공단 서울광역본부에서 한국반도체산업협회와 반도체 기업 5개사(삼성전자·SK하이닉스·앰코테크놀로지코리아·하나마이크론·심텍) 안전보건 담당 임원이 참석한 <b>산업안전 관리체계 점검 간담회</b>를 열었습니다.</li>
+    <li>점검 기간은 <b>2026.6.26~9.18</b>, 대상은 반도체 제조사업장 <b>27곳</b>, 적발은 산업안전보건법 위반 <b>총 338건</b>입니다. 주요 위반 사례로 <b>가스감지기 미설치</b>, <b>폭발위험장소 내 비방폭 전기기기 사용</b>이 제시됐습니다.</li>
+    <li>올해 설비 신설·유지·보수 작업 중 사고는 4월 배관 설치 중 염소가스 누출, 5월 설비 가동 준비 중 챔버 폭발, 6월 배관 전처리 중 불소 화재로 <b>월 1건씩 소계 3건</b>입니다.</li>
+    <li>노동부 주문은 ⓐ 업계 전반의 유사 위험요인 자율 점검·개선 ⓑ 작업 전 위험요인 확인·제거와 작업 중 안전작업절차 준수 점검 ⓒ 유해·위험 화학물질 취급설비에 <b>감지·경보·긴급차단장치</b> 설치와 설비 이상 사전 점검 ⓓ 비상상황 대비 정기 교육·훈련입니다.</li>
+    <li>홍경의 산업안전보건정책실장은 소량 노출로도 치명적 인명피해가 날 수 있는 화학물질을 다루는 업종인 만큼 각별한 주의가 필요하다는 취지로 말했습니다.</li>
+  </ul>
+  <div class="act"><b>실무 조치</b> — 화학물질 취급설비가 있는 위탁사업장은 오늘 중 ① 가스감지기 설치 위치·작동 여부 ② 폭발위험장소 구분도와 설치된 전기기기의 방폭 성능 ③ 긴급차단밸브 작동 ④ 설비 신설·보수 작업의 작업허가·입회 절차 4가지를 사진과 함께 기록해 두십시오. 위반 유형 2가지가 그대로 지적 사항이 됩니다.</div>
+  <div class="chk"><b>확인 필요</b> — 338건의 위반 유형별 내역(건수 분포)과 과태료·시정지시 처분 내역은 보도에 제시되지 않았습니다. 노동부 원문 보도자료로 대조하십시오. 「반복 사업장 감독 강화」의 판단 기준과 시행 일정도 보도에 없습니다.</div>
+  <div class="src">출처: 안전신문 2026.12.17 「반도체업계 화학사고 반복 사업장 감독 강화한다」 <a href="https://www.safetynews.co.kr/news/articleView.html?idxno=252186">safetynews.co.kr/news/articleView.html?idxno=252186</a> · 뉴스핌 2026.12.17 <a href="https://www.newspim.com/news/view/20261217000891">newspim.com/news/view/20261217000891</a></div>
+
+  <h3 class="art"><span class="tag t-r">2</span>여수 플라스틱 제조업체에서 40대 근로자 추락 부상</h3>
+  <ul>
+    <li>2026.12.17 13:19경 전남 여수시의 한 플라스틱 제조업체에서 작업 중이던 40대 근로자가 떨어져 다쳤습니다. 병원으로 옮겨져 치료를 받고 있습니다.</li>
+    <li>전남광주소방본부에 신고가 접수됐고 당국이 사고 경위를 조사 중입니다. 추락 높이·작업 내용·안전대 착용 여부는 보도에 없습니다.</li>
+  </ul>
+  <div class="act"><b>실무 조치</b> — 제조업 추락은 설비 상부 점검·보수와 지붕·채광창 작업에서 반복됩니다. 고소 작업이 있는 위탁사업장은 작업발판 설치 여부, 안전대 부착설비 유무, 2m 이상 작업의 작업계획서 작성 여부를 이번 주 순회점검 항목에 넣으십시오.</div>
+  <div class="chk"><b>확인 필요</b> — 사고 경위가 확정되지 않았습니다. 재해유형(추락) 외 기인물·작업내용은 단정하지 마십시오.</div>
+  <div class="src">출처: 남도일보 2026.12.17 「여수서 40대 근로자 작업 중 추락해 부상」 <a href="https://www.namdonews.com/news/articleView.html?idxno=932676">namdonews.com/news/articleView.html?idxno=932676</a></div>
+
+  <h3 class="art"><span class="tag t-b">3</span>경산 노사민정, 「2027 경산 안전 비전」 공동선언 — 소규모 사업장 안전 격차 해소</h3>
+  <ul>
+    <li>경산시 노사민정협의회는 2026.12.16 경산시청에서 노·사·민·정 위원 16명이 참여한 가운데 「2027 경산 안전 비전」 공동선언을 채택했습니다(보도 12.17).</li>
+    <li>대상은 소규모 사업장과 이동노동자 등 취약 근로자입니다. 올해 고용노동부 공모사업 2건 선정, 11월 이동노동자 쉼터 개소, 소규모 사업장 실태조사, 중대재해 「제로」 캠페인을 추진했습니다.</li>
+    <li>2027년에는 소규모 사업장 안전관리 지원과 취약 근로자 사업을 확대하고, 정기 점검과 현장 안전컨설팅을 운영할 계획입니다. 예산 규모는 보도에 없습니다.</li>
+  </ul>
+  <div class="act"><b>실무 조치</b> — 경산·경북권 위탁사업장 중 30인 미만 사업장은 지자체 안전컨설팅·공모사업이 무상 지원 통로가 됩니다. 내년 1월 지자체 공고를 확인해 신청 대상을 추려 두십시오.</div>
+  <div class="src">출처: 경북일보 2026.12.17 「경산 노사민정, 대기업·영세 사업장 간 산업안전 격차 줄인다」 <a href="https://kyongbuk.co.kr/news/articleView.html?idxno=4094732">kyongbuk.co.kr/news/articleView.html?idxno=4094732</a></div>
+</section>
+
+<section>
+  <h2 class="sec">② 중대재해 발생 알림(중대재해 사이렌)</h2>
+  <p><b>오늘 웹에서 확인된 사이렌 신규 배포 건: 없음</b></p>
+  <ul>
+    <li>확인한 출처: 고용노동부 정책자료실(정책소개 &gt; 정책자료실), 고용노동부 보도자료, 산업안전포털, 웹 검색. 12월분 월별 공개자료는 아직 등록되지 않았습니다.</li>
+    <li>직전 공개분은 <b>2026.12.07 등록 「'26년 11월 중대재해사이렌(오픈채팅방) 자료 공개」</b>(중대산업재해수사과)입니다. 월별 공개자료는 통상 익월 초에 정책자료실에 등록됩니다.</li>
+    <li>카카오톡 오픈채팅방 전용 배포분은 수집할 수 없습니다. 실시간 수신은 오픈채팅방 가입이 필요합니다.</li>
+    <li>외국인 근로자용 <b>17개 언어 번역본</b>이 함께 제공됩니다. 외국인 근로자가 있는 사업장은 해당 언어본을 내려받아 TBM에 쓰십시오.</li>
+  </ul>
+  <div class="warn"><b>주의</b> — 중대재해 사이렌은 고용노동부가 <b>통계 활용을 금지</b>한 자료입니다. 재해 건수·추세의 통계 근거로 쓰지 마십시오. 공공누리 <b>출처표시-상업적이용금지-변형금지</b> 조건이므로 이미지를 옮기지 않고 사실만 요약합니다.</div>
+  <div class="src">출처: 고용노동부 정책자료실 <a href="https://www.moel.go.kr/policy/policydata/list.do">moel.go.kr/policy/policydata/list.do</a></div>
+</section>
+
+<section>
+  <h2 class="sec">③ 법령·제도</h2>
+  <p><b>오늘 공포·개정된 법령, 신규 등록된 고시·훈령·예규는 확인되지 않았습니다.</b> 아래는 시행을 앞둔 기존 확정 사항을 실무 기준으로 정리한 것이며 오늘 나온 소식이 아닙니다.</p>
+
+  <h3 class="art">위험성평가 과태료 — 1단계 시행 D-15</h3>
+  <ul>
+    <li>근거: 산업안전보건법 <b>법률 제21374호</b>(2026.2.19 공포, <b>2026.6.1 시행</b>). 과태료 적용은 상시 50명 이상·건설 50억원 이상이 <b>2027.1.1</b>, 50명 미만·건설 50억원 미만이 <b>2028.1.1</b>입니다.</li>
+    <li>과태료 상한(법 제175조): 미실시 1,000만원 이하 / 근로자·근로자대표 참여 미보장·결과 미공유 500만원 이하 / 기록·보존 위반 300만원 이하.</li>
+    <li>고시: 「사업장 위험성평가에 관한 지침」 <b>고용노동부고시 제2026-73호</b>, <b>2026.11.4 전부개정·같은 날 시행</b>. 도급인·수급인 각각 또는 공동 실시, 근로자 참여 원칙은 사업장 순회점검, 근로자대표 참여 보장. 최초평가는 작업 시작 전, 정기평가는 매년 1회 이상, 수시평가는 관련 작업 시작 전입니다.</li>
+  </ul>
+  <div class="chk"><b>확인 필요</b> — 차수별 과태료 금액은 보도 간 차이가 있습니다(미실시 1차 500·2차 700·3차 1,000만원 보도와 시행령 별표의 50·150·300만원 소개가 함께 있습니다). 시행령 별표 현행 조문으로 대조한 뒤 사업장에 안내하십시오.</div>
+
+  <h3 class="art">2026.10.27 공포 개정 산업안전보건법 — 조문별 시행일</h3>
+  <ul>
+    <li>근거: <b>법률 제22122호</b>(2026.10.27 공포). 위 제21374호와는 <b>다른 법률</b>입니다.</li>
+    <li>공포일(2026.10.27) 시행: 폭염·한파에 따른 공사기간 연장 사유, 안전인증 면제 확대.</li>
+    <li><b>2027.1.28</b> 시행: 안전한일터위원회, 신고포상금.</li>
+    <li><b>2027.4.28</b> 시행: 반복 사망사고 과징금(3년 평균 영업이익 5% 범위, 5%가 30억원 미만이면 30억원 범위), 작업중지 확대.</li>
+    <li><b>2027.10.28</b> 시행: 건설업 외 업종 산업안전보건관리비 계상.</li>
+  </ul>
+
+  <h3 class="art">오늘 선고·보도된 판결</h3>
+  <p><b>오늘 선고되거나 보도된 중대재해처벌법·산업안전보건법 신규 판결은 검색으로 확인되지 않았습니다.</b> 2026.12.16 대전지법 제4형사부 항소심(대표 징역 2년·집행유예 4년, 법인 벌금 3억원)과 같은 날 부산지법 전원 무죄 선고는 제6호에 수록했습니다.</p>
+  <div class="chk"><b>확인 필요</b> — 판결은 선고 당일 보도되지 않는 경우가 있습니다. 다음 호에서 재검색합니다.</div>
+  <div class="src">출처: 국가법령정보센터 <a href="https://www.law.go.kr">law.go.kr</a> · 고용노동부 <a href="https://www.moel.go.kr">moel.go.kr</a> · 웹 검색(「중대재해처벌법 선고」 등)</div>
+</section>
+
+<section>
+  <h2 class="sec">④ 통계</h2>
+  <p><b>오늘 발표된 신규 산업재해 통계는 없습니다.</b> 고용노동부 보도자료·정책자료실에 산업재해 현황 또는 재해조사 대상 사고사망자 통계의 오늘 등록분이 확인되지 않았습니다.</p>
+  <div class="warn"><b>통계 기준 주의</b> — 「재해조사 대상 사고사망자」(고용노동부, 2022년부터 집계)와 「산업재해현황」(산재보험 승인 기준, 질병사망 포함)은 서로 다른 통계입니다. 두 수치를 같은 표에 섞어 쓰지 마십시오.</div>
+  <div class="src">출처: 고용노동부 보도자료 <a href="https://www.moel.go.kr/news/enews/report/enewsList.do">moel.go.kr/news/enews/report/enewsList.do</a> · 산업재해현황 <a href="https://labor.moel.go.kr/sasttc">labor.moel.go.kr/sasttc</a></div>
+</section>
+
+<section>
+  <h2 class="sec">⑤ 감독·점검</h2>
+  <h3 class="art">반도체 제조업 집중 점검 결과와 후속 감독</h3>
+  <div class="tblwrap">
+  <table>
+    <tr><th>구분</th><th>내용</th></tr>
+    <tr><td class="d">점검 기간</td><td>2026.6.26 ~ 9.18</td></tr>
+    <tr><td class="d">점검 대상</td><td>반도체 제조사업장 27곳</td></tr>
+    <tr><td class="d">적발 건수</td><td>산업안전보건법 위반 총 338건 (유형별 내역 미공개 · 확인 필요)</td></tr>
+    <tr><td class="d">주요 위반</td><td>가스감지기 미설치 / 폭발위험장소 내 비방폭 전기기기 사용</td></tr>
+    <tr><td class="d">올해 사고</td><td>4월 염소가스 누출 1건 + 5월 챔버 폭발 1건 + 6월 불소 화재 1건 = 소계 3건<br>모두 설비 신설·유지·보수 작업 중 발생</td></tr>
+    <tr><td class="d">후속 방침</td><td>유사사고 반복 사업장 감독 강화, 업계 전반 취약사례 전파, 안전투자 확대 유도</td></tr>
+  </table>
+  </div>
+  <div class="act"><b>실무 조치</b> — 화학설비 보유 사업장의 <b>비정형 작업</b>(신설·유지·보수)이 핵심입니다. ① 작업허가서에 가스 측정값·차단 범위·입회자를 적었는지 ② 운전정지·잠금(LOTO) 후 잔류 물질 퍼지를 했는지 ③ 작업구역 내 점화원 통제와 소화설비 배치 ④ 비상차단 훈련 기록 — 이 4가지를 다음 순회점검 체크리스트에 넣으십시오.</div>
+  <p class="note">※ 아래 두 항목은 2026년 감독 기조로 이미 확정된 사항이며 오늘 나온 소식이 아닙니다.</p>
+  <ul>
+    <li><b>지방노동감독관</b> — 「노동감독관 직무집행법」 2026.12.8 시행. 시·도 소속 감독관이 상시근로자 30인 미만 사업장의 노동기준·산업안전 감독을 수행합니다. 초기에 5개 지방정부(경기·제주·전남광주·경남·서울) 30명이 332개소를 우선 점검한 뒤 전국으로 확대합니다.</li>
+    <li><b>2026년 감독 기조</b> — 감독 물량 확대, 노무와 산업안전 통합감독, 법 위반 적발 시 즉시 제재 강화. 중상해재해(91일 이상 휴업이 필요한 사고성 재해) 발생 사업장 감독이 신설됐고, 최근 3년간 2건 이상이면 중대재해급 감독 대상으로 관리하며 위험요인 해소까지 반복 감독합니다. 현장에서는 서류 문구보다 실제 작업 조건, 방호장치·연동장치 작동, 비정형·고위험 작업의 안전조치 실행과 기록 유지를 봅니다.</li>
+  </ul>
+  <div class="chk"><b>확인 필요</b> — 지방노동감독관 투입 인원(30명)과 우선 점검 개소(332개소), 중상해재해 기준(91일, 최근 3년 2건)은 원문 대조가 필요합니다.</div>
+  <div class="src">출처: 안전신문 2026.12.17 <a href="https://www.safetynews.co.kr/news/articleView.html?idxno=252186">safetynews.co.kr/news/articleView.html?idxno=252186</a> · 뉴스핌 2026.12.17 <a href="https://www.newspim.com/news/view/20261217000891">newspim.com/news/view/20261217000891</a></div>
+</section>
+
+<section>
+  <h2 class="sec">⑥ 사고</h2>
+  <div class="tblwrap">
+  <table>
+    <tr><th>발생일시</th><th>지역·업종</th><th>재해유형</th><th>피해</th><th>출처</th></tr>
+    <tr><td class="d">2026.12.17<br>13:19경</td><td>전남 여수<br>플라스틱 제조업</td><td>추락</td><td>40대 근로자 1명 부상<br>(사망 아님, 치료 중)</td><td>남도일보 12.17</td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>작업 내용·추락 높이·안전대 착용 여부는 보도에 없습니다. 당국이 경위를 조사 중입니다.</li>
+    <li>발생일이 오늘인 사고만 수록했습니다. 과거 발생 사고는 오늘 건으로 쓰지 않습니다.</li>
+  </ul>
+  <div class="act"><b>실무 조치</b> — 제조업 고소 작업(설비 상부 점검·보수, 지붕·채광창, 사다리 작업)은 작업발판과 안전대 부착설비가 함께 있어야 합니다. 사다리 최상부 발판에서의 작업은 금지입니다.</div>
+  <div class="src">출처: 남도일보 2026.12.17 <a href="https://www.namdonews.com/news/articleView.html?idxno=932676">namdonews.com/news/articleView.html?idxno=932676</a></div>
+</section>
+
+<section>
+  <h2 class="sec">⑦ 지자체·기관 동향</h2>
+  <ul>
+    <li><b>경산시 노사민정협의회</b> — 2026.12.16 「2027 경산 안전 비전」 공동선언 채택(보도 12.17). 소규모 사업장·이동노동자 대상 안전 격차 해소, 2027년 안전컨설팅·정기 점검 운영 계획. 상세 내용은 ①-3 참조.</li>
+    <li><b>송파구시설관리공단</b> — 2027년 산업재해 예방을 위한 안전보건관리 강화 방침을 밝혔습니다(2026.12.17 보도). 구체적 사업 내용·예산은 원문 미확인입니다.</li>
+  </ul>
+  <div class="chk"><b>확인 필요</b> — 송파구시설관리공단 건은 보도 제목만 확인했고 본문을 대조하지 않았습니다. 인용 시 원문 확인 후 사용하십시오.</div>
+  <div class="src">출처: 경북일보 2026.12.17 <a href="https://kyongbuk.co.kr/news/articleView.html?idxno=4094732">kyongbuk.co.kr/news/articleView.html?idxno=4094732</a> · 전매일보 2026.12.17 <a href="https://jeonmae.co.kr/news/articleView.html?idxno=1323882">jeonmae.co.kr/news/articleView.html?idxno=1323882</a></div>
+</section>
+
+<section>
+  <h2 class="sec">⑧ 교육·홍보자료</h2>
+  <h3 class="art">교육자료·안내서</h3>
+  <ul>
+    <li><b>「2027 제도 개편을 반영한 위험성평가 안내서」</b> — 고용노동부·안전보건공단. 정책자료실 등록 2026.12.11, 배포 2026.12.14. 과태료 의무별 「Check Point」가 실려 있습니다. 공단 「미디어 현장배송」으로 신청할 수 있습니다. (오늘 신규 등록분 아님, 1월 1일 시행 대비용)</li>
+    <li>오늘 새로 등록된 교육자료·안내서·캠페인은 고용노동부 정책자료실과 안전보건공단에서 확인되지 않았습니다.</li>
+  </ul>
+
+  <h3 class="art">영상·방송 자료</h3>
+  <p><b>오늘 확인된 신규 영상 없음.</b> 아래 채널을 확인했습니다.</p>
+  <ul>
+    <li>고용노동부 유튜브 <a href="https://www.youtube.com/user/moelkorea">youtube.com/user/moelkorea</a></li>
+    <li>고용노동부 네이버 블로그 <a href="https://blog.naver.com/molab_suda">blog.naver.com/molab_suda</a></li>
+    <li>안전보건공단 공식 네이버 블로그 <a href="https://blog.naver.com/koshablog">blog.naver.com/koshablog</a></li>
+    <li>안전보건공단 유튜브 <a href="https://www.youtube.com/channel/UCu3HPCnMF_W07x6fmmwUuhQ">youtube.com/channel/UCu3HPCnMF_W07x6fmmwUuhQ</a> · <a href="https://www.youtube.com/channel/UCWXe8NEturM8xtTIKm7u6yA">youtube.com/channel/UCWXe8NEturM8xtTIKm7u6yA</a></li>
+  </ul>
+  <p class="note">오늘 주제(유해가스 누출·화학설비)와 연결해 쓸 수 있는 <b>기존</b> 영상으로 검색에서 실제 확인된 것은 다음 2건입니다. 신규 게시물이 아닙니다.</p>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=6886vrKJ9-g">밀폐공간 질식재해예방 필수 안전 수칙!</a> — youtube.com/watch?v=6886vrKJ9-g · 유해가스 취급·측정 교육에 활용</li>
+    <li><a href="https://www.youtube.com/watch?v=uugVHVzHpnE">밀폐공간 질식재해예방(16개국어)</a> — youtube.com/watch?v=uugVHVzHpnE · 외국인 근로자 교육에 활용</li>
+  </ul>
+  <div class="chk"><b>확인 필요</b> — 안전보건공단 공식 유튜브의 단일 채널 여부(위 두 채널 중 어느 쪽이 공식 대표 채널인지)는 확인되지 않았습니다. 게시일·영상 길이도 확인하지 못했습니다.</div>
+  <p class="note">저작권: 공단·노동부 영상은 공공누리 유형을 확인해 표시하고, 방송사 영상은 링크만 겁니다. 영상을 내려받아 자체 자료실에 올리지 않습니다.</p>
+</section>
+
+<section>
+  <h2 class="sec">⑨ 법령 시행일 캘린더</h2>
+  <div class="tblwrap">
+  <table>
+    <tr><th>시행일</th><th>D-day</th><th>내용</th><th>근거</th></tr>
+    <tr><td class="d">2027.1.1</td><td class="d">D-15</td><td>위험성평가 과태료 1단계(상시 50명 이상·건설 50억원 이상)</td><td>법률 제21374호</td></tr>
+    <tr><td class="d">2027.1.16</td><td class="d">D-30</td><td>MSDS 제출 유예 종료 <span class="chk">(종료일 확인 필요)</span></td><td>산안법 제110조 관련</td></tr>
+    <tr><td class="d">2027.1.28</td><td class="d">D-42</td><td>안전한일터위원회 · 신고포상금</td><td>법률 제22122호</td></tr>
+    <tr><td class="d">2027.4.28</td><td class="d">D-132</td><td>반복 사망사고 과징금 · 작업중지 확대</td><td>법률 제22122호</td></tr>
+    <tr><td class="d">2027.4.30</td><td class="d">D-134</td><td>안전보건 현황 공시 제출기한(2026년 현황)</td><td>산안법 제10조의2</td></tr>
+    <tr><td class="d">2027.6.1</td><td class="d">D-166</td><td>안전보건 현황 최초 공개</td><td>산안법 제10조의2</td></tr>
+    <tr><td class="d">2027.10.28</td><td class="d">D-315</td><td>건설업 외 업종 산업안전보건관리비 계상</td><td>법률 제22122호</td></tr>
+    <tr><td class="d">2028.1.1</td><td class="d">D-380</td><td>위험성평가 과태료 2단계(50명 미만·건설 50억원 미만)</td><td>법률 제21374호</td></tr>
+  </table>
+  </div>
+  <p class="note">안전보건 현황 공시제(산안법 제10조의2)는 <b>2026.8.1 이미 시행</b>된 제도입니다. 대상은 상시근로자 500명 이상 사업주, 건설업은 연간 공사계약액 1,200억원 이상, 그 밖에 공공기관·지방공기업이며 법인 단위로 공시합니다. 항목은 안전보건 관리체제, 산업재해 발생 현황, 안전보건 투자, 재발방지대책·이행계획입니다. 미이행 과태료 1,000만원 이하는 <span class="chk">확인 필요</span>.</p>
+</section>
+
+<section>
+  <h2 class="sec">⑩ 오늘 현장에서 할 일 5가지</h2>
+  <ol class="todo">
+    <li><b>화학물질 취급설비 4점 확인</b> — 가스감지기 설치 위치·작동, 폭발위험장소 구분도와 전기기기 방폭 성능, 긴급차단장치 작동, 경보 연동. 오늘 노동부가 지적한 위반 2가지가 그대로 들어 있습니다.</li>
+    <li><b>비정형 작업 허가 절차 점검</b> — 설비 신설·유지·보수·청소 작업의 작업허가서, 운전정지·잠금·표지판(LOTO), 잔류물 퍼지, 입회자 지정 기록을 확인하십시오. 반도체 3건 모두 비정형 작업 중 발생했습니다.</li>
+    <li><b>제조업 고소 작업 점검</b> — 설비 상부·지붕·사다리 작업의 작업발판, 안전대 부착설비, 2m 이상 작업계획서. 오늘 여수 사고가 제조업 추락입니다.</li>
+    <li><b>위험성평가 3종 서류 최종 점검(D-15)</b> — 실시 기록, 근로자·근로자대표 참여 증빙, 결과 공유 증빙. 2027.1.1부터 상시 50명 이상·건설 50억원 이상 사업장에 과태료가 적용됩니다.</li>
+    <li><b>동절기 비상대응 훈련 기록</b> — 화재·누출 상황 대비 정기 교육·훈련 실시 기록과 소화설비·대피경로 점검표를 올해 안에 마감하십시오.</li>
+  </ol>
+</section>
+
+<section>
+  <h2 class="sec">⑪ 당일 정부 공개자료 점검표</h2>
+  <div class="tblwrap">
+  <table>
+    <tr><th>출처</th><th>제목</th><th>등록일</th><th>반영 위치 / 미반영 사유</th></tr>
+    <tr><td class="d">고용노동부<br>보도자료</td><td>반도체 제조업 산업안전 관리체계 점검 간담회 개최 (언론 보도로 확인, 원문 게시 확인 불가)</td><td class="d">2026.12.17</td><td>①-1, ⑤에 반영</td></tr>
+    <tr><td class="d">고용노동부<br>보도자료</td><td>「공무직위원회 실무위원회」 개최</td><td class="d">2026.12.16</td><td>미반영 — 당일 자료 아님, 산업안전과 무관</td></tr>
+    <tr><td class="d">고용노동부<br>보도자료</td><td>한국장애인고용공단-한국승강기안전공단 장애인 고용증진·승강기 안전문화 확산 협약 체결</td><td class="d">2026.12.16</td><td>미반영 — 당일 자료 아님, 승강기 안전은 산안법 소관 밖</td></tr>
+    <tr><td class="d">고용노동부<br>보도자료</td><td>(참고) '26.11월 취업자수 9.4만명 증가 / 제14차 일자리전담반 회의 / 청년·사회적기업 / 산업인력공단 아이몬(AIMON)</td><td class="d">2026.12.16</td><td>미반영 — 당일 자료 아님, 고용정책 분야로 산업안전과 무관</td></tr>
+    <tr><td class="d">고용노동부<br>정책자료실</td><td>[지역산업특화고용센터] 해양산업_해양일자리 사용설명서 안내</td><td class="d">2026.12.15</td><td>미반영 — 산업안전과 무관</td></tr>
+    <tr><td class="d">고용노동부<br>정책자료실</td><td>2026.12.16~17 등록분</td><td class="d">—</td><td>등록분 없음</td></tr>
+    <tr><td class="d">고용노동부<br>훈령·예규·고시</td><td>오늘 등록분</td><td class="d">—</td><td>확인된 신규 고시·개정 고시 없음 — 정보공개 목록 원문 확인 불가 <span class="chk">확인 필요</span></td></tr>
+    <tr><td class="d">안전보건공단<br>공지·보도·자료실</td><td>오늘 등록분</td><td class="d">—</td><td>원문 확인 불가(공지사항 페이지 본문 미수신). 웹 검색으로도 12.17자 공단 발표 확인 안 됨 <span class="chk">확인 필요</span></td></tr>
+    <tr><td class="d">산업안전포털<br>(portal.kosha.or.kr)</td><td>중대재해 사이렌 12월분</td><td class="d">—</td><td>등록분 없음 — ②에 「확인된 건 없음」으로 반영</td></tr>
+    <tr><td class="d">고용노동부<br>정책자료실</td><td>'26년 11월 중대재해사이렌(오픈채팅방) 자료 공개</td><td class="d">2026.12.07</td><td>②에 직전 공개분으로 반영 (당일 자료 아님)</td></tr>
+    <tr><td class="d">고용노동부<br>정책자료실</td><td>2027 제도 개편을 반영한 위험성평가 안내서</td><td class="d">2026.12.11</td><td>⑧에 반영 (당일 자료 아님, 1.1 시행 대비)</td></tr>
+  </table>
+  </div>
+  <p class="note"><b>발행 전 자체 점검 16항목 완료(수정 3건)</b> — 수정 내용: ⑫ 출처에만 있고 본문에 없던 매체 1건 삭제, ⑤ 사고 3건의 소계 표기 추가, 현장게시용 삽화를 오늘 재해유형(화학물질 누출)에 맞는 자료로 교체.</p>
+</section>
+
+<section>
+  <h2 class="sec">⑫ 출처 및 확인 필요사항</h2>
+  <h3 class="art">출처</h3>
+  <ul>
+    <li>안전신문 2026.12.17 「반도체업계 화학사고 반복 사업장 감독 강화한다」 — ①-1, ⑤</li>
+    <li>뉴스핌 2026.12.17 「반도체 호조에 산업재해 증가 우려…노동부, 안전관리 강화 강조」 — ①-1, ⑤</li>
+    <li>남도일보 2026.12.17 「여수서 40대 근로자 작업 중 추락해 부상」 — ①-2, ⑥</li>
+    <li>경북일보 2026.12.17 「경산 노사민정, 대기업·영세 사업장 간 산업안전 격차 줄인다」 — ①-3, ⑦</li>
+    <li>전매일보 2026.12.17 「송파구시설관리공단, 2027년 산업재해 예방… 안전보건관리 강화」 — ⑦</li>
+    <li>고용노동부 보도자료 목록 / 정책자료실 목록 — ⑪ 점검표, ②, ④</li>
+    <li>안전보건공단 공지사항 — ⑪ 점검표(원문 확인 불가)</li>
+    <li>유튜브 검색 결과(밀폐공간 질식재해예방 영상 2건) — ⑧</li>
+    <li>국가법령정보센터(law.go.kr) — ③ 법률 번호·시행일 대조 기준</li>
+  </ul>
+  <h3 class="art">확인 필요사항 정리</h3>
+  <ul>
+    <li>반도체 점검 338건의 위반 유형별 내역, 처분 내역, 「반복 사업장 감독 강화」의 기준·일정</li>
+    <li>노동부 12.17 보도자료 원문 게시 여부(언론 보도로만 확인)</li>
+    <li>위험성평가 과태료 차수별 금액(보도 간 차이)</li>
+    <li>MSDS 제출 유예 종료일 2027.1.16</li>
+    <li>안전보건 현황 공시제 미이행 과태료 1,000만원 이하</li>
+    <li>지방노동감독관 투입 인원 30명·우선 점검 332개소</li>
+    <li>중상해재해 기준(91일 이상 휴업, 최근 3년 2건)</li>
+    <li>혼합기·파쇄기·분쇄기 안전검사 고시 번호(제2026-50호)·과태료·별표1 제외기준</li>
+    <li>명예산업안전감독관 참여 확대(2026.8.1)·재해조사 범위 확대(2026.12.1) 시행일</li>
+    <li>상시 근로자 수 산정 대법원 판결의 선고일(2026.1.29)·사건번호(2025도15060)</li>
+    <li>2026.12.16 부산지법 무죄 선고일·사건번호</li>
+    <li>중처법 판결 누적 현황(2026.11.4 기준 1심 180건 이상, 무죄 약 17건, 실형 15건)</li>
+    <li>안전보건공단 공식 유튜브 단일 채널 여부</li>
+    <li>송파구시설관리공단 보도 본문</li>
+    <li>고용노동부 훈령·예규·고시 당일 등록분, 안전보건공단 당일 등록분</li>
+  </ul>
+  <p class="note">※ 대법원 2026.10.20. 선고 2026도7102(리튬1차전지 공장 폭발·화재, 상고 기각 확정)는 사건번호·선고일·형량이 모두 확정값이므로 확인 필요 대상이 아닙니다.</p>
+</section>
+
+<footer>
+  발행 한국재해예방관리원(주) · 안전자료실 safetyplum.github.io<br>
+  법 조항·날짜·수치·고유명사는 출처 표기대로 옮겼습니다. 「확인 필요」 항목은 법제처 현행 조문 및 원문과 대조한 뒤 사용하십시오.
+</footer>
+
+</div>
+</body>
+</html>

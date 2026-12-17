@@ -1,0 +1,186 @@
+<!-- ============================================================
+  구글 블로그(Blogger) 본문 : 261216_2027 위험성평가, 이렇게 달라집니다
+  사용법 : 블로거 글쓰기 → 우측 상단 [HTML 보기] → 아래 전체 붙여넣기
+  작성일 : 2026.12.16 / 한국재해예방관리원(주)
+  ※ 자바스크립트 없이 CSS만 사용 / 표는 가로 스크롤
+============================================================= -->
+
+<style>
+.sp-book{--bg:#EAF4FB;--line:#BBD7EA;--ink:#111;--yel:#FFD400;--org:#FF8A3D;
+  font-family:'Noto Sans KR','맑은 고딕',sans-serif;color:var(--ink);
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  padding:14px;margin:0 0 18px;max-width:100%;box-sizing:border-box;}
+.sp-book *{box-sizing:border-box;}
+.sp-book input.sp-rd{position:absolute;opacity:0;pointer-events:none;}
+.sp-book .sp-page{display:none;min-height:60vh;}
+.sp-book h3.sp-ttl{margin:0 0 10px;padding:8px 10px;background:#fff;
+  border-left:6px solid var(--org);font-size:1.05rem;line-height:1.4;}
+.sp-book p,.sp-book li{font-size:0.97rem;line-height:1.75;margin:0 0 8px;}
+.sp-book ul,.sp-book ol{padding-left:20px;margin:0 0 10px;}
+.sp-book .sp-box{background:#fff;border:1px solid var(--line);
+  border-radius:8px;padding:10px 12px;margin:0 0 10px;}
+.sp-book .sp-key{background:linear-gradient(transparent 60%,var(--yel) 60%);font-weight:700;}
+.sp-book .sp-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 10px;}
+.sp-book table{border-collapse:collapse;min-width:520px;width:100%;background:#fff;}
+.sp-book th,.sp-book td{border:1px solid var(--line);padding:7px 9px;
+  font-size:0.9rem;line-height:1.5;text-align:center;}
+.sp-book th{background:#D9ECF8;font-weight:700;}
+.sp-book .sp-src{font-size:0.8rem;color:#444;margin:6px 0 0;}
+/* 페이지 안쪽 이전/다음 */
+.sp-book .sp-pn{display:flex;justify-content:space-between;gap:8px;margin-top:12px;}
+.sp-book .sp-pn label{background:#fff;border:1px solid var(--line);border-radius:6px;
+  padding:8px 14px;font-size:0.92rem;cursor:pointer;}
+/* 아래 페이지 번호 */
+.sp-book .sp-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+  margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);}
+.sp-book .sp-nav label{min-width:38px;height:38px;line-height:36px;text-align:center;
+  background:#fff;border:1px solid var(--line);border-radius:6px;
+  font-size:0.95rem;font-weight:700;cursor:pointer;}
+.sp-book .sp-nav label:hover{background:#D9ECF8;}
+/* 선택된 페이지 표시 + 해당 내용만 보이기 */
+#sp1:checked ~ .sp-body .sp-pg1,
+#sp2:checked ~ .sp-body .sp-pg2,
+#sp3:checked ~ .sp-body .sp-pg3,
+#sp4:checked ~ .sp-body .sp-pg4,
+#sp5:checked ~ .sp-body .sp-pg5,
+#sp6:checked ~ .sp-body .sp-pg6{display:block;}
+#sp1:checked ~ .sp-nav label[for=sp1],
+#sp2:checked ~ .sp-nav label[for=sp2],
+#sp3:checked ~ .sp-nav label[for=sp3],
+#sp4:checked ~ .sp-nav label[for=sp4],
+#sp5:checked ~ .sp-nav label[for=sp5],
+#sp6:checked ~ .sp-nav label[for=sp6]{background:var(--yel);border-color:#E6B800;}
+@media(max-width:480px){
+  .sp-book{padding:10px;}
+  .sp-book .sp-page{min-height:68vh;}
+  .sp-book p,.sp-book li{font-size:0.95rem;}
+}
+</style>
+
+<div class="sp-book">
+
+  <input class="sp-rd" type="radio" name="spPage" id="sp1" checked>
+  <input class="sp-rd" type="radio" name="spPage" id="sp2">
+  <input class="sp-rd" type="radio" name="spPage" id="sp3">
+  <input class="sp-rd" type="radio" name="spPage" id="sp4">
+  <input class="sp-rd" type="radio" name="spPage" id="sp5">
+  <input class="sp-rd" type="radio" name="spPage" id="sp6">
+
+  <div class="sp-body">
+
+    <section class="sp-page sp-pg1">
+      <h3 class="sp-ttl">1. 위험성평가, 이제 과태료가 붙습니다</h3>
+      <p>개정 산업안전보건법 제36조는 <span class="sp-key">2026년 6월 1일부터 이미 시행 중</span>입니다. 달라진 것은 과태료입니다.</p>
+      <p>2027년 1월 1일부터 상시근로자 50인 이상 사업장(건설업은 공사금액 50억원 이상)에 과태료가 부과됩니다. 50인 미만(건설 50억원 미만)은 2028년 1월 1일부터입니다.</p>
+      <div class="sp-box">
+        <p><b>이 글의 구성</b></p>
+        <ul>
+          <li>2쪽 — 제36조 5대 의무</li>
+          <li>3쪽 — 실시 시기와 상시평가</li>
+          <li>4쪽 — 현장 실행 5단계</li>
+          <li>5쪽 — 과태료와 시행일</li>
+          <li>6쪽 — 사업장 준비 체크리스트</li>
+        </ul>
+      </div>
+      <p><b>한 줄 요약</b> — 위험성평가는 서류를 만드는 일이 아니라, 근로자와 함께 위험을 찾아 고치고 알리고 남기는 활동입니다.</p>
+      <div class="sp-pn"><span></span><label for="sp2">다음 ▶</label></div>
+    </section>
+
+    <section class="sp-page sp-pg2">
+      <h3 class="sp-ttl">2. 제36조가 다섯 가지 의무로 나뉘었습니다</h3>
+      <p>개정 전에는 「실시하여야 한다」는 한 문장이었고 직접 과태료가 없었습니다. 지금은 의무가 다섯 가지로 나뉘고 각각에 제재가 붙었습니다.</p>
+      <div class="sp-tw">
+        <table>
+          <tr><th>의무</th><th>해야 할 일</th><th>근거</th><th>위반 시</th></tr>
+          <tr><td>① 실시</td><td>위험요인 파악 → 위험성 결정 → 개선대책 수립·이행</td><td>법 제36조제1항</td><td>1천만원 이하</td></tr>
+          <tr><td>② 근로자 참여</td><td>해당 작업 근로자를 평가에 참여</td><td>법 제36조제2항</td><td>500만원 이하</td></tr>
+          <tr><td>③ 근로자대표 참여</td><td>요구 시 전 과정 참여 보장</td><td>법 제36조제3항</td><td>500만원 이하</td></tr>
+          <tr><td>④ 결과 공유·주지</td><td>일정 사전 공유, 결과·개선대책 사후 주지</td><td>법 제36조제4항</td><td>500만원 이하</td></tr>
+          <tr><td>⑤ 기록·보존</td><td>실시 내용 기록, 3년 보존</td><td>법 제36조제5항</td><td>300만원 이하</td></tr>
+        </table>
+      </div>
+      <p class="sp-src">※ 표는 좌우로 밀어서 보실 수 있습니다. ※ 조문 항 번호는 현행 법령 대조 필요(확인 필요).</p>
+      <div class="sp-pn"><label for="sp1">◀ 이전</label><label for="sp3">다음 ▶</label></div>
+    </section>
+
+    <section class="sp-page sp-pg3">
+      <h3 class="sp-ttl">3. 언제 해야 하나요 — 최초·정기·수시, 그리고 상시평가</h3>
+      <div class="sp-box">
+        <p><b>최초평가</b> — 첫 작업을 시작하기 전까지</p>
+        <p><b>정기평가</b> — 최초평가 다음 연도부터 매년 1회 이상</p>
+        <p><b>수시평가</b> — 새로운 위험·변경·산업재해 발생 시 관련 작업 시작 전</p>
+      </div>
+      <p><b>상시평가</b>는 매월 위험성평가 → 매주 공유·이행점검 → 매일 작업 전 TBM으로 운영합니다.</p>
+      <p><span class="sp-key">상시평가를 해도 정기평가만 갈음됩니다.</span> 새로운 기계·설비 도입, 작업방법 변경, 산업재해 발생 등 수시평가 사유가 생기면 작업 시작 전에 별도로 평가해야 합니다. 현장에서 가장 많이 놓치는 부분입니다.</p>
+      <div class="sp-pn"><label for="sp2">◀ 이전</label><label for="sp4">다음 ▶</label></div>
+    </section>
+
+    <section class="sp-page sp-pg4">
+      <h3 class="sp-ttl">4. 현장에서는 이렇게 — 다섯 단계</h3>
+      <div class="sp-box">
+        <ol>
+          <li><b>일정 사전 공유</b> — 평가 시기·범위를 근로자에게 미리 알립니다</li>
+          <li><b>근로자 참여·위험요인 파악</b> — 근로자와 함께 현장을 돌며 찾습니다</li>
+          <li><b>위험성 결정</b> — 발생 가능성과 중대성을 고려해 수준을 정합니다</li>
+          <li><b>개선대책 수립·이행 및 확인</b> — 위험을 없애거나 줄이고 이행 여부를 확인합니다</li>
+          <li><b>결과 공유·기록 3년 보존</b> — 결과와 개선 조치를 공유하고 기록을 남깁니다</li>
+        </ol>
+      </div>
+      <p><b>공유는 두 번입니다.</b> 평가 전에는 일정을, 평가 후에는 결과와 개선대책을 알려야 합니다. 교육·설명회·게시·서면·전자적 방법을 쓸 수 있습니다.</p>
+      <p>근로자대표가 참여를 요구하면 전 과정 참여를 보장해야 합니다. 도급인·수급인은 공동평가가 가능하지만, 각자의 의무와 기록 보존은 그대로 유지됩니다.</p>
+      <div class="sp-pn"><label for="sp3">◀ 이전</label><label for="sp5">다음 ▶</label></div>
+    </section>
+
+    <section class="sp-page sp-pg5">
+      <h3 class="sp-ttl">5. 과태료와 시행일</h3>
+      <div class="sp-tw">
+        <table>
+          <tr><th>위반 내용</th><th>1차</th><th>2차</th><th>3차</th></tr>
+          <tr><td>위험성평가 미실시</td><td>500</td><td>700</td><td>1,000</td></tr>
+          <tr><td>근로자 미참여</td><td>150</td><td>300</td><td>500</td></tr>
+          <tr><td>근로자대표 요구에도 미참여</td><td>150</td><td>300</td><td>500</td></tr>
+          <tr><td>일정·결과 모두 미공유</td><td>150</td><td>300</td><td>500</td></tr>
+          <tr><td>일정·결과 중 하나 미공유</td><td>100</td><td>200</td><td>300</td></tr>
+          <tr><td>미기록·미보존</td><td>50</td><td>150</td><td>300</td></tr>
+        </table>
+      </div>
+      <p class="sp-src">단위 : 만원 / 위반 차수별 금액</p>
+      <div class="sp-box">
+        <p><b>2027. 1. 1.</b> — 상시근로자 50인 이상 (건설 50억원 이상)</p>
+        <p><b>2028. 1. 1.</b> — 상시근로자 50인 미만 (건설 50억원 미만)</p>
+      </div>
+      <p><span class="sp-key">과태료 적용이 늦어지는 것이지 실시 의무가 유예되는 것은 아닙니다.</span> 제36조에는 인원 기준이 없어 5인 미만 사업장도 실시 대상입니다.</p>
+      <div class="sp-pn"><label for="sp4">◀ 이전</label><label for="sp6">다음 ▶</label></div>
+    </section>
+
+    <section class="sp-page sp-pg6">
+      <h3 class="sp-ttl">6. 지금 바로 할 일 — 평가표부터 바꾸세요</h3>
+      <div class="sp-box">
+        <p>☐ 평가표에 <b>평가 일정 사전 공유</b>란이 있는가</p>
+        <p>☐ <b>참여 근로자 서명</b>란과 근로자대표 참여 요구 여부란이 있는가</p>
+        <p>☐ <b>위험성 수준</b>(가능성 × 중대성) 칸이 있는가</p>
+        <p>☐ <b>개선대책 이행 확인</b>란과 확인자란이 있는가</p>
+        <p>☐ <b>결과 공유 방법·일자</b>란이 있는가</p>
+        <p>☐ <b>보존기간 3년</b>이 표기되어 있는가</p>
+      </div>
+      <p>기존 체크리스트 양식의 장점은 그대로 두고, 법이 요구하는 증빙란만 더하면 됩니다. 작업 전 TBM에서 평가표를 그대로 공유하면 일정 공유와 결과 공유를 함께 처리할 수 있습니다.</p>
+      <div class="sp-box">
+        <p>안전자료실 : safetyplum.github.io</p>
+        <p>한국재해예방관리원(주)</p>
+      </div>
+      <p class="sp-src">출처 : 고용노동부·안전보건공단, 「2027 제도 개편을 반영한 위험성평가 안내서」(2026.12.) / 고용노동부 고시 제2026-73호 「사업장 위험성평가에 관한 지침」 / 산업안전보건법 제36조·제175조 (국가법령정보센터 law.go.kr)</p>
+      <div class="sp-pn"><label for="sp5">◀ 이전</label><span></span></div>
+    </section>
+
+  </div>
+
+  <nav class="sp-nav">
+    <label for="sp1">1</label>
+    <label for="sp2">2</label>
+    <label for="sp3">3</label>
+    <label for="sp4">4</label>
+    <label for="sp5">5</label>
+    <label for="sp6">6</label>
+  </nav>
+
+</div>

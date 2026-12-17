@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>안전자료실 홍보 안내</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: 현장 실무자끼리 건네는 담백한 안내문, 과장 없이 "이렇게 쓰면 됩니다"
+IDEA: 현장 게시판에 붙이는 안전 안내 게시물 + 바로 복사해 가는 홍보 문구 묶음
+PICTURE: 첫 화면 오른쪽에 블로그 글 미리보기 카드(실제로 복사될 글 모양)
+COLOUR and TYPE: 흐린 하늘색 바탕, 검정 글자, 안전노랑 버튼, 경고주황 주의 표시 / Noto Sans KR
+LAYOUT: 상단 안내+미리보기, 활용 6가지, 홍보 4단계, 복사용 문구 탭, 주의사항, 바닥글
+*/
+:root{color-scheme:light dark;--bg:light-dark(#e8f4fb,#0f1a21);--card:light-dark(#ffffff,#18262f);--ink:light-dark(#111111,#eef3f6);--sub:light-dark(#3a4650,#b8c6cf);--line:light-dark(#c6dcea,#2b3d48);--yel:#ffd21f;--org:#f2711c;--sky:light-dark(#cfe7f5,#1d3340)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 14px;font-weight:900;text-wrap:balance}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.25;margin:0 0 8px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px;font-weight:700}
+p{margin:0 0 12px}
+.lead{font-size:17px;color:var(--sub);max-width:36em}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid #111;cursor:pointer;font-family:inherit}
+.btn.y{background:var(--yel);color:#111}
+.btn.w{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn:focus-visible,.tab:focus-visible,.cp:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.url{display:inline-block;margin-top:12px;font-weight:700;font-size:15px;background:var(--card);border:1px dashed var(--sub);padding:6px 12px;border-radius:8px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(20,60,90,.14);overflow:hidden}
+.post .bar{display:flex;gap:6px;padding:12px 16px;background:var(--sky);border-bottom:1px solid var(--line);font-size:13px;color:var(--sub);align-items:center}
+.post .dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.post .body{padding:20px 22px}
+.post .ttl{font-size:20px;font-weight:800;line-height:1.35;margin-bottom:10px}
+.post ul{margin:8px 0 14px;padding-left:20px}
+.lk{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg)}
+.lk .ic{flex:none;width:52px;height:52px;border-radius:10px;background:var(--yel);display:grid;place-items:center;border:2px solid #111}
+.lk b{display:block;font-size:15px}.lk span{font-size:13px;color:var(--sub)}
+.tags{margin-top:12px;font-size:14px;color:#1f6fa8}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card .n{display:inline-block;background:var(--yel);border:2px solid #111;border-radius:8px;font-weight:800;font-size:13px;padding:1px 9px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--sub);margin:0}
+.alt{background:var(--sky)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px;counter-reset:s}
+.step{background:var(--card);border-radius:14px;padding:18px;border-top:6px solid var(--yel);counter-increment:s}
+.step h3::before{content:counter(s) ". "}
+.step p{font-size:15px;color:var(--sub);margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Noto Sans KR",sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--yel);border-color:#111;color:#111}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.panel .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.panel .hd span{font-size:14px;color:var(--sub)}
+.cp{min-height:44px;padding:0 18px;border-radius:10px;border:2px solid #111;background:var(--yel);color:#111;font:700 15px "Noto Sans KR",sans-serif;cursor:pointer}
+pre{margin:0;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:var(--bg);border-radius:10px;padding:16px;font:15px/1.7 "Noto Sans KR",sans-serif;max-height:420px;overflow:auto}
+.warn{border-left:6px solid var(--org);background:var(--card);border-radius:0 14px 14px 0;padding:18px 20px}
+.warn ul{margin:6px 0 0;padding-left:20px}.warn li{margin:4px 0}
+.warn strong{color:var(--org)}
+footer{text-align:center;font-size:14px;color:var(--sub)}
+footer a{color:inherit;font-weight:700}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:no-preference){.post{animation:up .6s ease-out both}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+
+<section class="band">
+<div class="wrap hero">
+ <div>
+  <h1>현장에서 바로 쓰는<br>무료 안전자료실</h1>
+  <p class="lead">TBM, 정기 안전보건교육, 위험성평가 준비에 쓸 수 있는 교육자료를 PDF로 모아 두었습니다. 회원가입 없이 주소만 열면 누구나 내려받을 수 있습니다.</p>
+  <div class="btns">
+   <a class="btn y" href="https://safetyplum.github.io" target="_blank" rel="noopener">안전자료실 바로가기</a>
+   <a class="btn w" href="#copy">홍보 문구 복사하기</a>
+  </div>
+  <span class="url">safetyplum.github.io</span>
+ </div>
+ <div class="post" aria-label="블로그 게시글 미리보기">
+  <div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i>&nbsp;블로그·카페 게시글 미리보기</div>
+  <div class="body">
+   <div class="ttl">TBM·안전교육 자료, 여기서 무료로 받아 쓰세요</div>
+   <p>매번 교육자료 만드느라 시간 쓰셨다면, 이렇게 활용해 보세요.</p>
+   <ul>
+    <li>아침 TBM 5분 교육 자료로</li>
+    <li>정기 안전보건교육 교안으로</li>
+    <li>위험성평가·점검 전 참고자료로</li>
+   </ul>
+   <div class="lk"><div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 9.3 9 10 5.2-.7 9-5 9-10V6z" fill="#111"/><path d="m8 12 3 3 5-6" stroke="#ffd21f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><div><b>무료 안전자료실</b><span>safetyplum.github.io</span></div></div>
+   <div class="tags">#안전교육자료 #TBM #위험성평가 #안전관리자</div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <h2>이렇게 활용하세요</h2>
+ <p class="lead">홍보 글에는 "자료가 있다"보다 "이렇게 쓰면 된다"를 앞에 두면 클릭이 늘어납니다.</p>
+ <div class="grid">
+  <div class="card"><span class="n">TBM</span><h3>아침 작업 전 5분 교육</h3><p>작업 내용에 맞는 장을 골라 휴대폰·태블릿으로 보여 주며 위험요인과 대책을 짚습니다.</p></div>
+  <div class="card"><span class="n">정기교육</span><h3>안전보건교육 교안</h3><p>PDF를 그대로 띄우거나 출력해 교육 시간에 사용하고, 교육일지 내용 작성에 참고합니다.</p></div>
+  <div class="card"><span class="n">위험성평가</span><h3>위험요인 찾기 참고</h3><p>작업별 사고사례와 예방대책을 보며 우리 사업장의 위험요인과 감소대책을 점검합니다.</p></div>
+  <div class="card"><span class="n">점검 준비</span><h3>순회점검·자율점검 전 확인</h3><p>점검 항목을 미리 훑어보고 현장에서 놓치기 쉬운 부분을 확인합니다.</p></div>
+  <div class="card"><span class="n">신규자</span><h3>신규 근로자 안내</h3><p>처음 온 근로자에게 기본 안전수칙을 자료로 보여 주며 설명합니다.</p></div>
+  <div class="card"><span class="n">공유</span><h3>협력업체·동료와 공유</h3><p>주소 한 줄만 보내면 누구나 같은 자료를 받아 볼 수 있습니다.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+ <h2>블로그·카페 홍보 4단계</h2>
+ <div class="steps">
+  <div class="step"><h3>문구 고르기</h3><p>아래에서 올릴 곳(블로그·카페·단톡방)에 맞는 문구를 복사합니다.</p></div>
+  <div class="step"><h3>활용 사례 한 줄 추가</h3><p>"오늘 TBM에 이 자료 썼습니다"처럼 직접 써 본 경험을 한 줄 넣으면 신뢰가 올라갑니다.</p></div>
+  <div class="step"><h3>링크 붙여넣기</h3><p>네이버 블로그·카페는 주소를 붙여넣으면 링크 카드가 생깁니다. HTML 편집이 되는 블로그(티스토리 등)는 배너 코드를 씁니다.</p></div>
+  <div class="step"><h3>게시판 규칙 확인</h3><p>카페는 홍보·자료공유 게시판이 따로 있는 경우가 많으니 해당 게시판에 올립니다.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="copy">
+<div class="wrap">
+ <h2>바로 복사하는 홍보 문구</h2>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div class="panel">
+  <div class="hd"><span id="hint"></span><button class="cp" id="cp" type="button">복사하기</button></div>
+  <pre id="txt"></pre>
+ </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <div class="warn">
+  <h3>홍보할 때 지켜 주세요</h3>
+  <ul>
+   <li><strong>카페 규칙 우선</strong> — 홍보 금지 카페나 일반 게시판에는 올리지 않습니다.</li>
+   <li><strong>같은 글 반복 금지</strong> — 여러 카페에 똑같은 글을 한꺼번에 올리면 스팸으로 처리될 수 있습니다. 활용 사례 문장을 조금씩 바꿔 주세요.</li>
+   <li><strong>출처 표시 유지</strong> — 자료 속 공단 삽화 등의 출처·공공누리 표시는 지우지 않고 그대로 둡니다.</li>
+   <li><strong>참고자료임을 안내</strong> — 법적 판단이 필요한 내용은 법제처 현행 법령과 대조해 사용하도록 안내합니다.</li>
+  </ul>
+ </div>
+</div>
+</section>
+
+<footer class="band">
+ <p>안전자료실 <a href="https://safetyplum.github.io" target="_blank" rel="noopener">safetyplum.github.io</a> · 운영 한국재해예방관리원(주)</p>
+</footer>
+
+<script>
+{
+const U='https://safetyplum.github.io';
+const T=[
+{k:'블로그 글',h:'네이버 블로그·티스토리 본문용 (제목 포함)',t:`[제목] TBM·안전교육 자료, 무료로 받아 쓰세요
+
+매번 교육자료 만드느라 시간 쓰시는 안전관리자·현장 관리자분들께 무료 안전자료실을 소개합니다.
+
+■ 이렇게 활용하세요
+① 아침 TBM 5분 교육 — 작업에 맞는 장을 골라 휴대폰으로 보여 주며 설명
+② 정기 안전보건교육 — PDF 그대로 띄우거나 출력해서 교안으로
+③ 위험성평가 준비 — 작업별 사고사례·예방대책을 보며 위험요인 점검
+④ 신규 근로자 안내 — 기본 안전수칙 설명 자료로
+
+■ 특징
+- 회원가입 없이 바로 열람·다운로드
+- 회사명 없는 일반 안전자료만 공개
+- 자료는 계속 추가됩니다
+
+▶ 안전자료실 바로가기
+${U}
+
+#안전교육자료 #TBM #위험성평가 #안전보건교육 #안전관리자 #산업안전`},
+{k:'카페 글',h:'카페 자료공유·홍보 게시판용 (짧게)',t:`[자료공유] 현장에서 바로 쓰는 무료 안전교육 자료실
+
+TBM, 정기교육, 위험성평가 준비할 때 쓸 수 있는 안전교육 자료를 PDF로 모아 두었습니다.
+가입 없이 주소만 열면 받을 수 있으니 필요하신 분들 편하게 쓰세요.
+
+저는 아침 TBM 때 휴대폰으로 해당 장을 띄워 놓고 설명하는 데 씁니다.
+
+▶ ${U}
+
+자료 요청이나 개선 의견 댓글로 남겨 주시면 반영하겠습니다.`},
+{k:'단톡방·밴드',h:'카카오톡 단톡방·밴드·문자용 한두 줄',t:`TBM·안전교육 자료 무료로 받아 쓰실 수 있는 곳 공유드립니다. 가입 없이 바로 열려요.
+▶ ${U}`},
+{k:'댓글용',h:'자료 질문 글에 다는 짧은 댓글',t:`교육자료 필요하시면 여기 참고해 보세요. TBM·정기교육용 PDF가 무료로 올라와 있습니다.
+${U}`},
+{k:'HTML 배너',h:'HTML 편집이 되는 블로그(티스토리 등)용 — 네이버 블로그는 주소만 붙여넣기',t:`<a href="${U}" target="_blank" rel="noopener" style="display:block;max-width:520px;padding:18px 20px;border:2px solid #111;border-radius:12px;background:#e8f4fb;color:#111;text-decoration:none;font-family:'Noto Sans KR',sans-serif">
+  <strong style="display:block;font-size:19px;margin-bottom:4px">현장에서 바로 쓰는 무료 안전자료실</strong>
+  <span style="display:block;font-size:15px;margin-bottom:12px">TBM · 정기교육 · 위험성평가 참고자료 (가입 없이 다운로드)</span>
+  <span style="display:inline-block;background:#ffd21f;border:2px solid #111;border-radius:8px;padding:6px 14px;font-weight:700">안전자료실 바로가기 →</span>
+</a>`}
+];
+const tabs=document.getElementById('tabs'),txt=document.getElementById('txt'),hint=document.getElementById('hint'),cp=document.getElementById('cp');
+let cur=0;
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function show(i){cur=i;tabs.innerHTML=T.map((x,j)=>`<button class="tab" role="tab" type="button" data-i="${j}" aria-selected="${j===i}">${esc(x.k)}</button>`).join('');txt.textContent=T[i].t;hint.textContent=T[i].h;cp.textContent='복사하기'}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show(+b.dataset.i)});
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(T[cur].t);cp.textContent='복사됨 ✓'}catch(err){const r=document.createRange();r.selectNodeContents(txt);const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='선택됨 — 길게 눌러 복사'}});
+show(0);
+}
+</script>
+</body>
+</html>

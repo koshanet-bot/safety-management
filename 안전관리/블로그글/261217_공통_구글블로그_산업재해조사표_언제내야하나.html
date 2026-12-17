@@ -1,0 +1,152 @@
+<!-- 261217 산업재해조사표, 언제 내야 하나? — 3일 휴업 판단부터 과태료까지 / 구글 블로그 HTML 보기에 전체 붙여넣기 / 한국재해예방관리원(주) -->
+<style>
+.sp-book{--bg:#EAF4FB;--line:#BBD7EA;--ink:#111;--yel:#FFD400;--org:#FF8A3D;font-family:'Noto Sans KR','맑은 고딕',sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 18px;max-width:100%;box-sizing:border-box;}
+.sp-book *{box-sizing:border-box;}
+.sp-book input.sp-rd{position:absolute;opacity:0;pointer-events:none;}
+.sp-book .sp-page{display:none;min-height:60vh;}
+.sp-book h3.sp-ttl{margin:0 0 10px;padding:8px 10px;background:#fff;border-left:6px solid var(--org);font-size:1.05rem;line-height:1.4;}
+.sp-book p,.sp-book li{font-size:0.97rem;line-height:1.75;margin:0 0 8px;}
+.sp-book ul,.sp-book ol{padding-left:20px;margin:0 0 10px;}
+.sp-book .sp-box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0 0 10px;}
+.sp-book .sp-key{background:linear-gradient(transparent 60%,var(--yel) 60%);font-weight:700;}
+.sp-book .sp-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 10px;}
+.sp-book table{border-collapse:collapse;min-width:520px;width:100%;background:#fff;}
+.sp-book th,.sp-book td{border:1px solid var(--line);padding:7px 9px;font-size:0.9rem;line-height:1.5;text-align:center;}
+.sp-book th{background:#D9ECF8;font-weight:700;}
+.sp-book .sp-src{font-size:0.8rem;color:#444;margin:6px 0 0;}
+.sp-book .sp-pn{display:flex;justify-content:space-between;gap:8px;margin-top:12px;}
+.sp-book .sp-pn label{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 14px;font-size:0.92rem;cursor:pointer;}
+.sp-book .sp-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);}
+.sp-book .sp-nav label{min-width:38px;height:38px;line-height:36px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:0.95rem;font-weight:700;cursor:pointer;}
+.sp-book .sp-nav label:hover{background:#D9ECF8;}
+
+#sp1:checked ~ .sp-body .sp-pg1,
+#sp2:checked ~ .sp-body .sp-pg2,
+#sp3:checked ~ .sp-body .sp-pg3,
+#sp4:checked ~ .sp-body .sp-pg4,
+#sp5:checked ~ .sp-body .sp-pg5,
+#sp6:checked ~ .sp-body .sp-pg6,
+#sp7:checked ~ .sp-body .sp-pg7{display:block;}
+#sp1:checked ~ .sp-nav label[for=sp1],
+#sp2:checked ~ .sp-nav label[for=sp2],
+#sp3:checked ~ .sp-nav label[for=sp3],
+#sp4:checked ~ .sp-nav label[for=sp4],
+#sp5:checked ~ .sp-nav label[for=sp5],
+#sp6:checked ~ .sp-nav label[for=sp6],
+#sp7:checked ~ .sp-nav label[for=sp7]{background:var(--yel);border-color:#E6B800;}
+@media(max-width:480px){.sp-book{padding:10px;}.sp-book .sp-page{min-height:68vh;}.sp-book p,.sp-book li{font-size:0.95rem;}}
+</style>
+<div class="sp-book">
+<input class="sp-rd" type="radio" name="spPage" id="sp1" checked>
+<input class="sp-rd" type="radio" name="spPage" id="sp2">
+<input class="sp-rd" type="radio" name="spPage" id="sp3">
+<input class="sp-rd" type="radio" name="spPage" id="sp4">
+<input class="sp-rd" type="radio" name="spPage" id="sp5">
+<input class="sp-rd" type="radio" name="spPage" id="sp6">
+<input class="sp-rd" type="radio" name="spPage" id="sp7">
+<div class="sp-body">
+<section class="sp-page sp-pg1">
+<h3 class="sp-ttl">1. 들어가며 — 결론부터 세 줄</h3>
+<p>산업재해조사표는 <span class="sp-key">사망 또는 3일 이상 휴업이 필요한 산업재해</span>가 나면, <b>발생한 날부터 1개월 이내</b>에 관할 지방고용노동관서에 내야 합니다.</p>
+<div class="sp-box">
+<ol>
+<li><b>언제 내나</b> — 사망, 또는 3일 이상 휴업이 필요한 부상·질병 → 1개월 이내 (별지 제30호서식)</li>
+<li><b>무엇으로 판단하나</b> — 실제 결근 일수가 아니라 <span class="sp-key">의사 초진 소견·진단서</span>. 근로자 과실이 있어도 보고 대상</li>
+<li><b>언제 빼나</b> — 산재인지 다투면 요양승인일부터 1개월, 사업장 밖 교통사고처럼 법 위반이 아닌 것이 명백하면 제외</li>
+</ol>
+</div>
+<p class="sp-src">기준 : 고용노동부 법령해석(2026. 7. 9.) · 법제처 국가법령정보센터</p>
+<div class="sp-pn"><span></span><label for="sp2">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg2">
+<h3 class="sp-ttl">2. 법적 근거 — 어느 조문이 무엇을 정하나</h3>
+<div class="sp-tw"><table>
+<tr><th>조문</th><th>내용</th></tr>
+<tr><td>산업안전보건법 제57조제3항</td><td>산업재해 발생 보고 의무</td></tr>
+<tr><td>같은 법 시행규칙 제73조</td><td>사망·3일 이상 휴업 → 1개월 이내 제출</td></tr>
+<tr><td>별지 제30호서식</td><td>산업재해조사표 서식</td></tr>
+<tr><td>같은 법 시행령 별표 35</td><td>미제출·거짓보고 과태료</td></tr>
+</table></div>
+<p class="sp-src">※ 표는 좌우로 밀어서 보실 수 있습니다.</p>
+<div class="sp-box"><p>“3일 이상의 휴업에서 휴업 일수는 실제 휴업여부와 관계없이 재해피해를 객관적으로 증명해 주는 <span class="sp-key">의사 초진 소견</span>으로 판단합니다.”</p>
+<p class="sp-src">— 고용노동부 법령해석(2026. 7. 9.) 회답 나목</p></div>
+<div class="sp-pn"><label for="sp1">◀ 이전</label><label for="sp3">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg3">
+<h3 class="sp-ttl">3. ‘3일 이상 휴업’ 계산 3원칙</h3>
+<div class="sp-box"><ol>
+<li><b>재해일 제외</b> — 다친 날은 3일에 넣지 않습니다.</li>
+<li><b>공휴일·휴무일 포함</b> — 법정공휴일·휴무일도 휴업기간에 셉니다.</li>
+<li><b>연속 3일</b> — 중간에 하루 정상 출근하면 끊깁니다.</li>
+</ol></div>
+<div class="sp-tw"><table>
+<tr><th>구분</th><th>4.30</th><th>5.1</th><th>5.2</th><th>5.3</th><th>결론</th></tr>
+<tr><td>사례 ①</td><td>재해일</td><td>근로자의 날</td><td>휴업</td><td>휴업</td><td><b>제출 대상</b></td></tr>
+<tr><td>사례 ②</td><td>재해일</td><td>근로자의 날</td><td>정상근무</td><td>휴무</td><td>대상 아님</td></tr>
+</table></div>
+<p class="sp-src">※ 반차·조퇴는 원칙적으로 휴업일수에 넣지 않지만, 의사 소견상 휴업이 필요한 기간이 3일 이상이면 포함될 수 있습니다. 출처 : m.blog.naver.com/cplabyk/223452172374</p>
+<div class="sp-pn"><label for="sp2">◀ 이전</label><label for="sp4">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg4">
+<h3 class="sp-ttl">4. 누가 내나 — 원하청·일용직·5인 미만</h3>
+<div class="sp-box"><ul>
+<li><b>제출 사업주</b> = <span class="sp-key">재해자와 직접 근로계약을 맺은 사업주</span>. 하도급 근로자가 다치면 하도급사(수급인)가 냅니다.</li>
+<li><b>원도급사</b>는 서식의 ‘건설업만 작성’ 칸(원수급 사업장명·산재관리번호·공사현장명) 정보를 주고, 하도급 재해를 파악할 창구를 운영합니다.</li>
+<li><b>일용직</b>도 의사 소견상 노동력을 3일 이상 잃었으면 대상입니다.</li>
+<li><b>5인 미만 사업장·아르바이트생</b>도 똑같이 보고 대상입니다.</li>
+<li>조사표에는 <b>근로자대표</b>(없으면 재해자 본인)의 확인을 받습니다.</li>
+</ul></div>
+<p class="sp-src">출처 : 산업안전보건법 제2조 · 시행규칙 제73조제3항 · ehancnc.co.kr(건설닥터) · safeg.co.kr/insight/45</p>
+<div class="sp-pn"><label for="sp3">◀ 이전</label><label for="sp5">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg5">
+<h3 class="sp-ttl">5. 기한이 달라지는 경우와 제외되는 경우</h3>
+<div class="sp-tw"><table>
+<tr><th>상황</th><th>판단</th></tr>
+<tr><td>산재인지 다툼·불명확, 질병</td><td>근로복지공단 요양승인일부터 1개월 이내</td></tr>
+<tr><td>통상 경로 출퇴근 사고 (자가용 등)</td><td>보고 의무 없음</td></tr>
+<tr><td>회사 통근버스 등 지배·관리하 출퇴근</td><td>법 위반이 아닌 것이 명백하면 제외, 아니면 제출 검토</td></tr>
+<tr><td>회사 주관 야유회·체육행사</td><td>보상 인정과 보고는 별개 — 법 위반 기인이 명백하지 않으면 제출 검토</td></tr>
+<tr><td>퇴근 후 임의 사적 운동</td><td>원칙적으로 대상 아님 (시설 하자가 원인이면 검토)</td></tr>
+</table></div>
+<p class="sp-src">※ 표는 좌우로 밀어서 보실 수 있습니다.</p>
+<div class="sp-box"><p><span class="sp-key">공상 처리해도 제출 의무는 그대로</span>입니다. 산재 신청(근로자→공단)과 조사표(사업주→노동부)는 별개 절차입니다.</p></div>
+<p class="sp-src">출처 : 산업안전보건법 시행령 별표 35 · 고용노동부 법령해석(2026. 7. 9.) · 산재보험법 시행령 제30조·제35조</p>
+<div class="sp-pn"><label for="sp4">◀ 이전</label><label for="sp6">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg6">
+<h3 class="sp-ttl">6. 작성법 — 다섯 블록과 재발방지계획</h3>
+<div class="sp-box"><ol>
+<li>사업장 정보 (건설업은 공사 정보 추가)</li>
+<li>재해자 정보 (고용형태·상해 종류·휴업예상일수)</li>
+<li>재해 발생 개요 — <b>누가·언제·어디서·무슨 작업·어떤 설비·어떤 과정</b></li>
+<li>재해 발생 원인 — 직접 원인 + 관리적 원인</li>
+<li>재발방지계획 — <span class="sp-key">구체적 조치</span>로</li>
+</ol></div>
+<div class="sp-tw"><table>
+<tr><th>✗ 이렇게 쓰면 안 됨</th><th>○ 이렇게 씀</th></tr>
+<tr><td>안전교육 실시</td><td>안전난간·작업발판 개선, 추락방호망 설치</td></tr>
+<tr><td>근로자 주의</td><td>작업방법 변경, 작업 전 점검 절차, 보호구 착용 점검</td></tr>
+</table></div>
+<div class="sp-box"><p>☐ 발생일부터 1개월을 넘기지 않았나 &nbsp;☐ 의사 소견 3일 이상 &nbsp;☐ 근로자대표 확인 &nbsp;☐ 개요 6요소·원인 2가지 &nbsp;☐ 접수 확인</p></div>
+<div class="sp-pn"><label for="sp5">◀ 이전</label><label for="sp7">다음 ▶</label></div>
+</section>
+<section class="sp-page sp-pg7">
+<h3 class="sp-ttl">7. 과태료 · 정리 · 자료 받는 곳</h3>
+<div class="sp-tw"><table>
+<tr><th>구분</th><th>1차</th><th>2차</th><th>3차 이상</th></tr>
+<tr><td>일반 재해 미보고</td><td>700만원</td><td>1,000만원</td><td>1,500만원</td></tr>
+<tr><td>일반 재해 거짓보고</td><td>1,500만원</td><td>1,500만원</td><td>1,500만원</td></tr>
+<tr><td>중대재해 미보고·거짓보고</td><td>3,000만원</td><td>3,000만원</td><td>3,000만원</td></tr>
+</table></div>
+<p class="sp-src">※ 상시근로자 10명 미만은 100분의 70 적용. 산재를 숨기면 1년 이하 징역 또는 1천만원 이하 벌금(법 제170조). 금액은 시행령 별표 35 현행 원문 대조 필요.</p>
+<div class="sp-box">
+<p>▶ 32장 PDF 원본 : <a href="https://safetyplum.github.io" target="_blank">안전자료실 safetyplum.github.io</a> (SP-0206)</p>
+<p>▶ 개별 사안은 사업장 관할 지방고용노동관서 산재예방감독과에 확인하세요.</p>
+<p>한국재해예방관리원(주)</p></div>
+<p class="sp-src">출처 : 고용노동부 법령해석(2026. 7. 9.) · 법제처 국가법령정보센터 · labor6164/223771815496 · delight_cpla/223051494135 · 이 글은 공개 자료를 정리한 참고자료입니다.</p>
+<div class="sp-pn"><label for="sp6">◀ 이전</label><span></span></div>
+</section>
+</div>
+<nav class="sp-nav"><label for="sp1">1</label><label for="sp2">2</label><label for="sp3">3</label><label for="sp4">4</label><label for="sp5">5</label><label for="sp6">6</label><label for="sp7">7</label></nav>
+</div>
