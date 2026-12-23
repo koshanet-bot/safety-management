@@ -1,0 +1,65 @@
+<h2 class="sec">⑥ 사고</h2>
+<div class="card">
+<h3>경기 양주 건설현장 철근 배근 작업 중 추락 사망 — 중대재해 발생 공시·부분 작업중지</h3>
+<div class="meta">발생 <b>2026.12.19</b> · 공시 2026.12.21 · <b>오늘(2026.12.23) 후속 보도</b> · 재해유형 떨어짐 · 건설업</div>
+<ul>
+<li><b>사고 경위</b> — 1층 바닥 슬래브 보에서 철근 배근 작업 중 이동하다 중심을 잃고 <b>시스템비계 외부로</b> 떨어져 60대 근로자 1명이 숨졌습니다(목격자 진술 기준). 부상자는 없습니다.</li>
+<li><b>공시</b> — 시공사가 2026.12.21 금융감독원 전자공시시스템에 중대재해 발생을 공시했고, 재발방지대책을 수립할 예정이라고 밝혔습니다.</li>
+<li><b>조치</b> — 경찰과 고용노동부가 현장을 확인했고, <b>고용노동부 의정부지청이 철근 배근 및 관련 공종에 부분 작업중지 명령</b>을 내렸습니다.</li>
+</ul>
+<div class="warn">수사 중인 사안으로 사고 원인은 확정되지 않았습니다. 사망 경위의 세부 묘사와 재해자 개인정보는 싣지 않습니다.</div>
+<div class="act"><b>실무 조치</b> — 슬래브 보 위 철근 배근은 <b>발판 없이 보 위를 걷는 구간</b>이 생기는 작업입니다. 오늘 건설 위탁 현장에서 ⒜ 보·거더 상부 이동 경로에 <b>작업발판 또는 안전대 부착설비(수평구명줄)</b>가 끊김 없이 설치돼 있는지 ⒝ 시스템비계 최외곽에 안전난간(상부 90cm 이상)과 발끝막이판이 빠진 구간이 없는지 ⒞ 추락방호망 설치 위치가 작업면 아래 적정 높이에 있는지 ⒟ 안전대 착용과 <b>실제 체결</b> 여부를 사진으로 남기십시오. 안전대는 「착용」이 아니라 「거는 곳에 걸었는가」가 쟁점이 됩니다.</div>
+<div class="chk"><b>확인 필요</b> — ⒜ 사고 장소 표기가 보도별로 <b>양주</b>(경향신문·뉴시스·SBS·헤럴드경제·뉴스락)와 <b>의정부</b>(베타뉴스)로 엇갈립니다. 관할이 고용노동부 의정부지청이어서 생긴 혼선으로 보이나, 교육자료에 지명을 쓸 때는 관할 지청에 확인하십시오. ⒝ 재해자 연령도 「60대」와 「65세」로 보도가 다릅니다. ⒞ 중대재해처벌법 적용 여부와 수사 범위, 작업중지의 범위·기간·해제 조건은 공시·보도에 나오지 않습니다. ⒟ 이 사고는 <b>제11호(2026.12.21)에서 1차 보도</b>로 다룬 건이며, 오늘은 공시·작업중지 명령 등 새로 확인된 사실만 실었습니다.</div>
+<div class="src">출처 베타뉴스(2026.12.23 15:33) · 경향신문(2026.12.19) · 뉴시스(2026.12.19) · SBS(news.sbs.co.kr) · 헤럴드경제 · 뉴스락</div>
+</div>
+
+<h2 class="sec">⑦ 지자체 · 기관 동향</h2>
+<div class="card">
+<h3>고용노동부 양성평등위원회, 성인지 관점의 인공지능·노동안전 정책 제언</h3>
+<div class="meta">고용노동부 보도자료 · 2026.12.23 등록(등록번호 16393)</div>
+<p>고용노동부 양성평등위원회가 성인지 관점에서 인공지능(AI)과 <b>노동안전</b> 정책에 대한 제언을 내놓았습니다.</p>
+<div class="chk"><b>확인 필요</b> — 제언의 구체적 내용은 보도자료 본문(iframe)에서 확인하지 못했습니다. 제목·등록일만 확인한 단계이므로, 노동안전 분야 제언을 인용하실 때는 보도자료 원문(첨부파일)을 내려받아 확인하십시오.</div>
+<div class="act"><b>실무 조치</b> — 여성 근로자가 있는 위탁 사업장은 보호구 치수(안전화·안전대·장갑)와 휴게·위생시설이 성별에 맞게 갖춰져 있는지 연말 점검 항목에 한 줄 넣어 두십시오. 제도 변화와 무관하게 감독에서 자주 지적되는 부분입니다.</div>
+<div class="src">출처 고용노동부 보도자료 「고용노동부 양성평등위원회, 성인지 관점의 인공지능(AI), 노동안전 정책 제언」(2026.12.23 등록)</div>
+</div>
+<h2 class="sec">⑧ 교육 · 홍보자료</h2>
+<div class="card">
+<h3>바로 쓸 수 있는 교육자료 — 연말 교육 편성용</h3>
+<div class="scroll"><table>
+<tr><th>자료</th><th>발행·등록</th><th>쓰임</th></tr>
+<tr><td>2027 제도 개편을 반영한 위험성평가 안내서</td><td class="c">고용노동부·안전보건공단<br>정책자료실 2026.12.11 등록</td><td>과태료 의무별 「Check Point」 수록. 2027.1.1 과태료 1단계 대비 교육교재</td></tr>
+<tr><td>2026 중대재해 사고백서(함께 할 때 안전이 완성된다)</td><td class="c">고용노동부 중대산업재해수사과<br>정책자료실 2026.12.21 등록</td><td>머리말(경영책임자용 제도 요약)·부록 중처법 판례 분석. 전자책 무료</td></tr>
+<tr><td>2026년 동절기 건설현장 안전보건길잡이</td><td class="c">건설산재예방감독과<br>정책자료실 2026.11.27 등록</td><td>동절기 양생·화기·한파 작업 TBM 교재</td></tr>
+<tr><td>미세먼지로 인한 건강장해 예방수칙(18개 외국어 번역본 포함)</td><td class="c">직업건강증진팀<br>정책자료실 2026.12.01 등록</td><td>외국인 근로자 보건교육</td></tr>
+</table></div>
+<div class="act"><b>실무 조치</b> — 1월 정기 안전보건교육 편성을 오늘 끝내십시오. 1월 교안의 축은 ⒜ 위험성평가 과태료(1.1 시행) ⒝ 안전일터 포상금(1.28 시행) 두 가지입니다. 포상금은 「근로자가 신고하면 돈을 받는다」가 아니라 <b>「사업주가 지시했는데 안 지키면 근로자도 과태료 대상이 된다」</b>는 점을 함께 설명해야 현장에서 오해가 없습니다.</div>
+
+<h4>영상 · 방송 자료</h4>
+<p><b>⒜ 오늘 ⑥에 실은 사고 관련 보도</b></p>
+<div class="warn">시청 전 <b>「수사 중인 사안으로 원인은 확정되지 않았다」</b>는 점을 먼저 알리십시오.</div>
+<ul>
+<li>SBS — 「양주 건설 현장서 일하던 60대 남성, 지하로 추락해 숨져」 · <span class="url">https://news.sbs.co.kr/news/endPage.do?news_id=N1008901004</span><br>· 활용: 건설현장 TBM에서 추락 사고 경각심 환기용. <span class="chk" style="padding:0 4px">확인 필요 — 이 페이지에 방송 영상이 함께 실려 있는지, 보도일이 언제인지는 열어서 확인하십시오. 같은 사고를 다룬 유튜브 방송 영상은 오늘 검색에서 확인되지 않았습니다.</span></li>
+</ul>
+<div class="note">검색 결과에 함께 나온 「의정부 추락 사고」 관련 KBS·YTN·SBS 유튜브 영상들은 <b>2025년에 발생한 다른 건설사의 다른 사고</b>입니다. 이번 사고 영상이 아니므로 교육자료에 붙이지 마십시오.</div>
+
+<p><b>⒝ 안전보건공단 공식 유튜브(youtube.com/user/koshamovie) 최근 영상</b> — 2026.12.23 채널 확인</p>
+<div class="scroll"><table>
+<tr><th>영상</th><th>길이</th><th>게시</th><th>주소 · 활용</th></tr>
+<tr><td>안전한 벌목작업 : 벌목 방법 및 절차</td><td class="c">5:08</td><td class="c">1일 전<br>(2026.12.22)</td><td><span class="url">https://www.youtube.com/watch?v=DqIlkw5XyHs</span><br>· 활용: 동절기 벌목·수목 작업 특별교육</td></tr>
+<tr><td>[골든타임 CCTV] 떨어짐 사고 편</td><td class="c">11:22</td><td class="c">2주 전</td><td><span class="url">https://www.youtube.com/watch?v=hyfsMPK0-bQ</span><br>· 활용: <b>오늘 ⑥ 추락 사망사고와 같은 유형</b>. 건설·제조 공통 추락 교육 본편</td></tr>
+<tr><td>[골든타임 CCTV] 깔림 사고 편</td><td class="c">11:26</td><td class="c">3주 전</td><td><span class="url">https://www.youtube.com/watch?v=mkCSXVUROBs</span><br>· 활용: 포상금 신고 6개 유형 중 깔림·뒤집힘 교육</td></tr>
+<tr><td>김민정 특별교육 — 타워크레인 작업 신호 절차</td><td class="c">7:12</td><td class="c">3주 전</td><td><span class="url">https://www.youtube.com/watch?v=S971y9ZaSqU</span><br>· 활용: 양중작업 신호수 특별교육</td></tr>
+<tr><td>[안전, 첫걸음] 운행 전 점검부터 주차까지 지게차 안전수칙 A to Z</td><td class="c">40:25</td><td class="c">1개월 전</td><td><span class="url">https://www.youtube.com/watch?v=btAMHWUVXAQ</span><br>· 활용: 제조·물류 지게차 정기교육(장편)</td></tr>
+<tr><td>[안전 체크] 한랭질환 예방법</td><td class="c">1:01</td><td class="c">1개월 전</td><td><span class="url">https://www.youtube.com/watch?v=3KvbSJhwIJU</span><br>· 활용: 동절기 옥외작업 TBM 1분 영상</td></tr>
+</table></div>
+<div class="chk"><b>확인 필요</b> — 유튜브 채널 목록이 자동 번역된 영어 제목으로 표시되어, 위 제목은 썸네일과 화면에 보인 한글 표기를 바탕으로 적었습니다. 교육자료에 제목을 인용하실 때는 영상 페이지에서 원제목을 확인하십시오. 게시일도 「1일 전·2주 전」 식 표기를 옮긴 것이므로 정확한 날짜는 영상 페이지에서 확인하십시오.</div>
+
+<p><b>⒞ 상시 활용 채널</b></p>
+<ul>
+<li>안전보건공단 — 유튜브 <span class="url">youtube.com/user/koshamovie</span> · 블로그 <span class="url">blog.naver.com/koshablog</span> · 인스타그램 <span class="url">instagram.com/kosha.angel</span> · X <span class="url">x.com/koshanet</span> · 페이스북 <span class="url">facebook.com/koshanet</span></li>
+<li>고용노동부 — 유튜브 <span class="url">youtube.com/user/moelkorea</span> · 블로그 <span class="url">blog.naver.com/molab_suda</span> · X <span class="url">twitter.com/molab_suda</span> · 페이스북 <span class="url">facebook.com/moel.tomorrow</span> · 인스타그램 <span class="url">instagram.com/moel.tomorrow</span></li>
+</ul>
+<div class="note">저작권 — 공단·노동부 영상은 공공누리 유형을 확인해 인용하고, <b>방송사 영상은 링크만</b> 겁니다. 영상을 내려받거나 화면을 캡처해 보관·게시하지 않습니다.</div>
+<div class="src">출처 안전보건공단 공식 유튜브 채널(2026.12.23 조회) · 안전보건공단 산업안전포털 누리집 하단 공식 채널 안내 · SBS</div>
+</div>
+
