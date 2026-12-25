@@ -1,0 +1,57 @@
+<style>
+*{margin:0;padding:0;}
+.sbrief{background:#dfeaf2;color:#111;font-family:'Noto Sans KR','Malgun Gothic',sans-serif;line-height:1.6;font-size:15px;}
+.sbrief *{box-sizing:border-box;}
+.sbrief .wrap{max-width:980px;margin:0 auto;padding:18px 14px 40px;}
+.sbrief .top{background:linear-gradient(100deg,#17365d 0%,#24507f 70%,#3a6fa5 100%);border-radius:10px;padding:22px 24px;margin-bottom:18px;}
+.sbrief .top .badge{display:inline-block;background:#f08c2e;color:#fff;font-size:12px;font-weight:900;letter-spacing:.5px;padding:3px 10px;border-radius:4px;margin-bottom:8px;}
+.sbrief .top h1{color:#fff;font-size:30px;font-weight:900;letter-spacing:-1px;margin:0 0 6px;line-height:1.15;}
+.sbrief .top .meta{color:#dce9f5;font-size:14px;font-weight:500;margin:0 0 12px;}
+.sbrief .top .lead{background:rgba(255,255,255,.92);color:#111;font-size:14px;border-left:5px solid #ffd43b;border-radius:6px;padding:11px 14px;margin:0;}
+body section{background:#fff;border:1px solid #c7d8e4;border-radius:10px;padding:18px 20px;margin-bottom:16px;}
+body h2{font-size:21px;font-weight:900;color:#111;margin:0 0 14px;padding-bottom:9px;border-bottom:3px solid #ffd43b;letter-spacing:-.5px;}
+body h2 .num{color:#17365d;margin-right:6px;}
+body h2 .small{font-size:13px;font-weight:500;color:#444;}
+body h3{font-size:17px;font-weight:900;color:#17365d;margin:0 0 7px;letter-spacing:-.4px;line-height:1.35;}
+body h3.sub{font-size:15px;color:#111;background:#eaf2f8;border-left:5px solid #17365d;padding:6px 10px;border-radius:0 4px 4px 0;margin:16px 0 9px;}
+body h4{font-size:15px;font-weight:900;color:#17365d;margin:0 0 8px;}
+.sbrief .art{border:1px solid #dbe6ee;border-radius:8px;padding:14px 16px;margin-bottom:14px;background:#fbfdfe;}
+.sbrief .art:last-child{margin-bottom:0;}
+body p{margin:0 0 9px;font-size:14.5px;}
+body p:last-child{margin-bottom:0;}
+.sbrief .src{font-size:12.5px;color:#444;font-weight:700;margin-bottom:8px;}
+.sbrief .do{background:#eaf7ee;border-left:5px solid #2f8f4e;border-radius:0 5px 5px 0;padding:9px 12px;font-size:14px;margin-top:10px;}
+.sbrief .do b{color:#1d6b38;}
+.sbrief .warn{background:#fdf1e3;border-left:5px solid #f08c2e;border-radius:0 5px 5px 0;padding:9px 12px;font-size:14px;margin-top:10px;}
+.sbrief .warn b{color:#a85c05;}
+.sbrief .box{background:#fffaea;border:1px solid #ffd43b;border-radius:6px;padding:11px 13px;font-size:14px;}
+.sbrief .note{font-size:13px;color:#333;background:#f3f7fa;border-radius:5px;padding:9px 12px;margin-top:9px;}
+.sbrief .basis{background:#f3f7fa;border:1px dashed #9ab6cb;border-radius:8px;padding:14px 16px;margin-top:14px;}
+.sbrief .chk{color:#b35c00;font-weight:800;}
+body ul.ul{margin:0;padding-left:0;list-style:none;}
+body ul.ul li{font-size:14.5px;line-height:1.62;padding-left:16px;position:relative;margin-bottom:7px;}
+body ul.ul li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:#24507f;}
+body ol.ol{margin:0;padding-left:22px;}
+body ol.ol li{font-size:14.5px;line-height:1.62;margin-bottom:7px;}
+.sbrief .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+body table.tb{border-collapse:collapse;width:100%;min-width:620px;margin:10px 0;font-size:13.5px;}
+body table.tb th{background:#17365d;color:#fff;font-weight:700;padding:7px 9px;border:1px solid #c7d8e4;text-align:left;}
+body table.tb td{padding:7px 9px;border:1px solid #c7d8e4;vertical-align:top;color:#111;background:#fff;}
+body table.tb tr:nth-child(even) td{background:#f7fafc;}
+body table.tb tr.sum td{background:#fff3cd;font-weight:800;}
+body a{color:#1a5fa8;word-break:break-all;}
+.sbrief .vid li{font-size:13.5px;}
+.sbrief .src-list li{font-size:13.5px;}
+.sbrief .ft{text-align:center;font-size:12.5px;color:#444;padding:14px 0 4px;}
+
+</style><div style="background:linear-gradient(100deg,#17365d,#24507f);border-radius:10px;padding:22px;color:#fff"><div>🦺 안전브리핑 · SAFETY BRIEFING</div><h1 style="color:#fff">일일 안전뉴스 브리핑 제15호 — 2026.12.25</h1><div><span style="background:#ffd43b;color:#111;padding:3px 10px;border-radius:12px">건설 5개사 6명 사망</span> <span style="background:#fff;color:#111;padding:3px 10px;border-radius:12px">강원 산업현장 사망 35명</span> <span style="background:#fff;color:#111;padding:3px 10px;border-radius:12px">안산 6.5t 자재 깔림</span></div></div><!--more--><div class="sbrief">
+<div class="wrap">
+
+<header class="top">
+  <div class="badge">DAILY BRIEFING</div>
+  <h1>일일 안전뉴스 브리핑</h1>
+  <p class="meta">제15호 · 2026년 12월 25일(금) · 제조업·건설업 공통 · 발행 한국재해예방관리원(주)</p>
+  <p class="lead">오늘은 성탄절 공휴일입니다. 고용노동부 보도자료·정책자료실·훈령예규고시, 안전보건공단 공지 네 곳 모두 <b>12월 25일 등록분이 없었습니다</b>. 그래서 오늘 보도된 언론 기사(12.25)와 직전 영업일(12.23~12.24) 정부 공개자료를 날짜를 밝혀 함께 실었습니다.</p>
+</header>
+
+<!-- (1) -->
